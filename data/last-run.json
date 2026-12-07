@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-06T16:11:32.607781+00:00",
-  "finished_at": "2026-12-06T16:11:52.736540+00:00",
+  "attempted_at": "2026-12-07T20:34:29.066776+00:00",
+  "finished_at": "2026-12-07T20:34:42.662212+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 686,
-  "excluded": 681,
+  "collected": 682,
+  "excluded": 677,
   "matches": 5,
   "open": 3,
   "unverified": 2,
@@ -13,7 +13,7 @@
       "name": "Murex employer Workday",
       "complete": false,
       "pages": 1,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/Software-Engineer--C---_JR_SF22484"
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Santiago/Staff-Accountant_JR102652"
     },
     {
       "name": "Qube employer Greenhouse",
