@@ -1,6 +1,6 @@
 # C++ internships — Paris
 
-Last update: **2026-12-08T20:22:25+01:00 (Europe/Paris)**
+Last update: **2026-12-09T23:09:48+01:00 (Europe/Paris)**
 Search status: **INCOMPLETE — partial results**
 Location scope: **paris**
 
@@ -16,7 +16,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T09:57:57-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
-- **Last verification attempt:** 2026-12-08T19:22:04.831154+00:00
+- **Last verification attempt:** 2026-12-09T22:09:26.044198+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -28,7 +28,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T10:10:35-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
-- **Last verification attempt:** 2026-12-08T19:22:04.831154+00:00
+- **Last verification attempt:** 2026-12-09T22:09:26.044198+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -40,7 +40,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T09:56:30-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
-- **Last verification attempt:** 2026-12-08T19:22:04.831154+00:00
+- **Last verification attempt:** 2026-12-09T22:09:26.044198+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -56,7 +56,7 @@ These match the role/location filters, but accepting applications could not be c
 - **Posting date:** 2026-09-18T08:01:34.287Z
 - **Application:** [Apply](<https://jobs.smartrecruiters.com/Meritis/744000150302003-developpeur-c-h-f-?oga=true>)
 - **Listing:** [Source](<https://jobs.smartrecruiters.com/Meritis/744000150302003-developpeur-c-h-f->)
-- **Last verification attempt:** 2026-12-08T19:22:04.831154+00:00
+- **Last verification attempt:** 2026-12-09T22:09:26.044198+00:00
 - **Availability:** unverified — The page loaded, but a job-specific employer application form could not be confirmed.
 - **Discovered on:** Meritis employer SmartRecruiters
 
@@ -68,7 +68,7 @@ These match the role/location filters, but accepting applications could not be c
 - **Posting date:** 2026-09-18T08:03:56.400Z
 - **Application:** [Apply](<https://jobs.smartrecruiters.com/Meritis/744000150298227-it-quant-h-f-?oga=true>)
 - **Listing:** [Source](<https://jobs.smartrecruiters.com/Meritis/744000150298227-it-quant-h-f->)
-- **Last verification attempt:** 2026-12-08T19:22:04.831154+00:00
+- **Last verification attempt:** 2026-12-09T22:09:26.044198+00:00
 - **Availability:** unverified — The page loaded, but a job-specific employer application form could not be confirmed.
 - **Discovered on:** Meritis employer SmartRecruiters
 
@@ -76,11 +76,11 @@ These match the role/location filters, but accepting applications could not be c
 
 | Source | Pages recorded | Listings collected | Result |
 |---|---:|---:|---|
-| Murex employer Workday | 1 | 0 | INCOMPLETE: SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Santiago/Staff-Accountant_JR102652 |
-| Qube employer Greenhouse | 1 | 213 | Completed |
-| Datadog employer Greenhouse | 1 | 395 | Completed |
-| Alice & Bob employer Lever | 2 | 41 | Completed |
-| Winamax employer Lever | 2 | 17 | Completed |
+| Murex employer Workday | 1 | 4 | INCOMPLETE: SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/Senior-MX3-DevOps-Engineer_JR103387 |
+| Qube employer Greenhouse | 1 | 214 | Completed |
+| Datadog employer Greenhouse | 1 | 390 | Completed |
+| Alice & Bob employer Lever | 2 | 39 | Completed |
+| Winamax employer Lever | 2 | 18 | Completed |
 | Meritis employer SmartRecruiters | 2 | 11 | Completed |
 | Ubisoft employer SmartRecruiters | 1 | 10 | Completed |
 | Optioncarriere public search | 1 | 0 | INCOMPLETE: SourceError: No jobs or explicit empty-state found; unsupported, blocked or JavaScript search |

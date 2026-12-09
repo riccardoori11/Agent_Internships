@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-08T19:22:04.831154+00:00",
-  "finished_at": "2026-12-08T19:22:25.802491+00:00",
+  "attempted_at": "2026-12-09T22:09:26.044198+00:00",
+  "finished_at": "2026-12-09T22:09:48.254980+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 691,
-  "excluded": 686,
+  "collected": 690,
+  "excluded": 685,
   "matches": 5,
   "open": 3,
   "unverified": 2,
@@ -13,7 +13,7 @@
       "name": "Murex employer Workday",
       "complete": false,
       "pages": 1,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Santiago/Staff-Accountant_JR102652"
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/Senior-MX3-DevOps-Engineer_JR103387"
     },
     {
       "name": "Qube employer Greenhouse",
