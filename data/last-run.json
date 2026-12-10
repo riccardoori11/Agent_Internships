@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-09T22:09:26.044198+00:00",
-  "finished_at": "2026-12-09T22:09:48.254980+00:00",
+  "attempted_at": "2026-12-10T23:47:44.088888+00:00",
+  "finished_at": "2026-12-10T23:47:54.323495+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 690,
-  "excluded": 685,
+  "collected": 679,
+  "excluded": 674,
   "matches": 5,
   "open": 3,
   "unverified": 2,
@@ -12,8 +12,8 @@
     {
       "name": "Murex employer Workday",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/Senior-MX3-DevOps-Engineer_JR103387"
+      "pages": 0,
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs"
     },
     {
       "name": "Qube employer Greenhouse",
