@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-10T23:47:44.088888+00:00",
-  "finished_at": "2026-12-10T23:47:54.323495+00:00",
+  "attempted_at": "2026-12-12T00:14:54.220874+00:00",
+  "finished_at": "2026-12-12T00:19:05.361917+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 679,
-  "excluded": 674,
+  "collected": 695,
+  "excluded": 690,
   "matches": 5,
   "open": 3,
   "unverified": 2,
@@ -54,8 +54,8 @@
     {
       "name": "Optioncarriere public search",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: No jobs or explicit empty-state found; unsupported, blocked or JavaScript search"
+      "pages": 0,
+      "error": "SourceError: Network failure: https://www.optioncarriere.com/recherche/emplois?s=stage%20C%2B%2B&l=Paris%2C%20France: <urlopen error timed out>"
     },
     {
       "name": "Hellowork public search",
