@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-12T22:56:52.783742+00:00",
-  "finished_at": "2026-12-12T22:57:16.229469+00:00",
+  "attempted_at": "2026-12-13T22:39:53.328430+00:00",
+  "finished_at": "2026-12-13T22:40:03.140268+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 696,
-  "excluded": 691,
+  "collected": 695,
+  "excluded": 690,
   "matches": 5,
   "open": 3,
   "unverified": 2,
@@ -12,8 +12,8 @@
     {
       "name": "Murex employer Workday",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/Software-Engineer--C---_JR_SF22484"
+      "pages": 0,
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs"
     },
     {
       "name": "Qube employer Greenhouse",
