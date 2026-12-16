@@ -1,10 +1,10 @@
 # C++ internships — Paris
 
-Last update: **2026-12-16T03:54:28+01:00 (Europe/Paris)**
+Last update: **2026-12-16T18:49:12+01:00 (Europe/Paris)**
 Search status: **INCOMPLETE — partial results**
 Location scope: **paris**
 
-Confirmed accepting applications: **3** · Unverified: **2**
+Confirmed accepting applications: **3** · Unverified: **0**
 
 ## Open internships
 
@@ -16,7 +16,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T09:57:57-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
-- **Last verification attempt:** 2026-12-16T02:50:17.682401+00:00
+- **Last verification attempt:** 2026-12-16T17:49:02.788722+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -28,7 +28,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T10:10:35-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
-- **Last verification attempt:** 2026-12-16T02:50:17.682401+00:00
+- **Last verification attempt:** 2026-12-16T17:49:02.788722+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -40,7 +40,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 - **Posting date:** 2026-09-08T09:56:30-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
-- **Last verification attempt:** 2026-12-16T02:50:17.682401+00:00
+- **Last verification attempt:** 2026-12-16T17:49:02.788722+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -48,29 +48,7 @@ Confirmed accepting applications: **3** · Unverified: **2**
 
 These match the role/location filters, but accepting applications could not be confirmed.
 
-### Meritis — Développeur C++ (H/F)
-
-- **Location / work arrangement:** Paris, IDF, fr / Not provided
-- **C++ evidence:** Développeur C++ (H/F) — Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm Vous interviendrez au sein d’une équipe de développement Front Office spécialisée dans les produits dérivés actions, avec pour objectif principal d’améliorer et de maintenir les automates de contribution liés aux produits de type warrants, certific
-- **Start / duration:** Not provided / Not provided
-- **Posting date:** 2026-09-18T08:01:34.287Z
-- **Application:** [Apply](<https://jobs.smartrecruiters.com/Meritis/744000150302003-developpeur-c-h-f-?oga=true>)
-- **Listing:** [Source](<https://jobs.smartrecruiters.com/Meritis/744000150302003-developpeur-c-h-f->)
-- **Last verification attempt:** 2026-12-16T02:50:17.682401+00:00
-- **Availability:** unverified — The page loaded, but a job-specific employer application form could not be confirmed.
-- **Discovered on:** Meritis employer SmartRecruiters
-
-### Meritis — IT Quant (H/F)
-
-- **Location / work arrangement:** Paris, IDF, fr / Not provided
-- **C++ evidence:** Solides bases en programmation (Go, Python, C++ ou Java) et intérêt pour les langages orientés objet ;
-- **Start / duration:** Not provided / Not provided
-- **Posting date:** 2026-09-18T08:03:56.400Z
-- **Application:** [Apply](<https://jobs.smartrecruiters.com/Meritis/744000150298227-it-quant-h-f-?oga=true>)
-- **Listing:** [Source](<https://jobs.smartrecruiters.com/Meritis/744000150298227-it-quant-h-f->)
-- **Last verification attempt:** 2026-12-16T02:50:17.682401+00:00
-- **Availability:** unverified — The page loaded, but a job-specific employer application form could not be confirmed.
-- **Discovered on:** Meritis employer SmartRecruiters
+None.
 
 ## Sources searched
 
@@ -78,12 +56,12 @@ These match the role/location filters, but accepting applications could not be c
 |---|---:|---:|---|
 | Murex employer Workday | 0 | 0 | INCOMPLETE: SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs |
 | Qube employer Greenhouse | 1 | 210 | Completed |
-| Datadog employer Greenhouse | 1 | 403 | Completed |
+| Datadog employer Greenhouse | 1 | 404 | Completed |
 | Alice & Bob employer Lever | 2 | 37 | Completed |
 | Winamax employer Lever | 2 | 17 | Completed |
-| Meritis employer SmartRecruiters | 2 | 11 | Completed |
-| Ubisoft employer SmartRecruiters | 1 | 9 | Completed |
-| Optioncarriere public search | 0 | 0 | INCOMPLETE: SourceError: Network failure: https://www.optioncarriere.com/recherche/emplois?s=stage%20C%2B%2B&l=Paris%2C%20France: &lt;urlopen error timed out&gt; |
+| Meritis employer SmartRecruiters | 2 | 3 | Completed |
+| Ubisoft employer SmartRecruiters | 1 | 7 | Completed |
+| Optioncarriere public search | 1 | 0 | INCOMPLETE: SourceError: No jobs or explicit empty-state found; unsupported, blocked or JavaScript search |
 | Hellowork public search | 1 | 4 | INCOMPLETE: SourceError: JavaScript pagination control advertises more results without a usable next link |
 | Welcome to the Jungle public search | 0 | 0 | INCOMPLETE: SourceError: HTTP 403: https://www.welcometothejungle.com/fr/jobs?query=stage%20C%2B%2B&aroundQuery=Paris%2C%20France |
 
