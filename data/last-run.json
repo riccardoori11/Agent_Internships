@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-17T14:00:27.865844+00:00",
-  "finished_at": "2026-12-17T14:04:38.231940+00:00",
+  "attempted_at": "2026-12-18T13:40:47.560978+00:00",
+  "finished_at": "2026-12-18T13:40:57.772132+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 679,
-  "excluded": 676,
+  "collected": 671,
+  "excluded": 668,
   "matches": 3,
   "open": 3,
   "unverified": 0,
@@ -54,14 +54,14 @@
     {
       "name": "Optioncarriere public search",
       "complete": false,
-      "pages": 0,
-      "error": "SourceError: Network failure: https://www.optioncarriere.com/recherche/emplois?s=stage%20C%2B%2B&l=Paris%2C%20France: <urlopen error timed out>"
+      "pages": 1,
+      "error": "SourceError: No jobs or explicit empty-state found; unsupported, blocked or JavaScript search"
     },
     {
       "name": "Hellowork public search",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: JavaScript pagination control advertises more results without a usable next link"
+      "pages": 0,
+      "error": "SourceError: HTTP 403: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=stage%20C%2B%2B&l=Paris%2C%20France"
     },
     {
       "name": "Welcome to the Jungle public search",
