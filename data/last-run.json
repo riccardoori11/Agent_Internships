@@ -1,19 +1,19 @@
 {
-  "attempted_at": "2026-12-18T13:40:47.560978+00:00",
-  "finished_at": "2026-12-18T13:40:57.772132+00:00",
+  "attempted_at": "2026-12-19T12:58:51.959416+00:00",
+  "finished_at": "2026-12-19T13:03:02.537527+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 671,
-  "excluded": 668,
-  "matches": 3,
+  "collected": 668,
+  "excluded": 664,
+  "matches": 4,
   "open": 3,
-  "unverified": 0,
+  "unverified": 1,
   "sources": [
     {
       "name": "Murex employer Workday",
       "complete": false,
-      "pages": 0,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs"
+      "pages": 1,
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Beirut/MX3-DevOps-Engineer_JR103486"
     },
     {
       "name": "Qube employer Greenhouse",
@@ -54,8 +54,8 @@
     {
       "name": "Optioncarriere public search",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: No jobs or explicit empty-state found; unsupported, blocked or JavaScript search"
+      "pages": 0,
+      "error": "SourceError: Network failure: https://www.optioncarriere.com/recherche/emplois?s=stage%20C%2B%2B&l=Paris%2C%20France: <urlopen error timed out>"
     },
     {
       "name": "Hellowork public search",
