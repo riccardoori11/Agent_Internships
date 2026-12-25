@@ -1,6 +1,6 @@
 # C++ internships — Paris
 
-Last update: **2026-12-24T15:41:30+01:00 (Europe/Paris)**
+Last update: **2026-12-25T15:34:13+01:00 (Europe/Paris)**
 Search status: **INCOMPLETE — partial results**
 Location scope: **paris**
 
@@ -16,7 +16,7 @@ Confirmed accepting applications: **3** · Unverified: **0**
 - **Posting date:** 2026-09-08T09:57:57-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002>)
-- **Last verification attempt:** 2026-12-24T14:41:19.983112+00:00
+- **Last verification attempt:** 2026-12-25T14:33:58.003896+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -28,7 +28,7 @@ Confirmed accepting applications: **3** · Unverified: **0**
 - **Posting date:** 2026-09-08T10:10:35-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002>)
-- **Last verification attempt:** 2026-12-24T14:41:19.983112+00:00
+- **Last verification attempt:** 2026-12-25T14:33:58.003896+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -40,7 +40,7 @@ Confirmed accepting applications: **3** · Unverified: **0**
 - **Posting date:** 2026-09-08T09:56:30-04:00
 - **Application:** [Apply](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
 - **Listing:** [Source](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002>)
-- **Last verification attempt:** 2026-12-24T14:41:19.983112+00:00
+- **Last verification attempt:** 2026-12-25T14:33:58.003896+00:00
 - **Availability:** open — A candidate application form is available on the employer's job-specific page.
 - **Discovered on:** Qube employer Greenhouse
 
@@ -56,7 +56,7 @@ None.
 |---|---:|---:|---|
 | Murex employer Workday | 0 | 0 | INCOMPLETE: SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs |
 | Qube employer Greenhouse | 1 | 204 | Completed |
-| Datadog employer Greenhouse | 1 | 378 | Completed |
+| Datadog employer Greenhouse | 1 | 375 | Completed |
 | Alice & Bob employer Lever | 2 | 34 | Completed |
 | Winamax employer Lever | 2 | 16 | Completed |
 | Meritis employer SmartRecruiters | 2 | 3 | Completed |
