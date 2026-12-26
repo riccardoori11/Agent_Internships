@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-25T14:33:58.003896+00:00",
-  "finished_at": "2026-12-25T14:34:13.348328+00:00",
+  "attempted_at": "2026-12-26T13:58:55.648603+00:00",
+  "finished_at": "2026-12-26T13:59:15.492233+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 637,
-  "excluded": 634,
+  "collected": 635,
+  "excluded": 632,
   "matches": 3,
   "open": 3,
   "unverified": 0,
@@ -12,8 +12,8 @@
     {
       "name": "Murex employer Workday",
       "complete": false,
-      "pages": 0,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs"
+      "pages": 1,
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514"
     },
     {
       "name": "Qube employer Greenhouse",
