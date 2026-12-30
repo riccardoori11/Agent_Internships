@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-29T15:38:49.768931+00:00",
-  "finished_at": "2026-12-29T15:39:05.644006+00:00",
+  "attempted_at": "2026-12-30T14:54:35.825202+00:00",
+  "finished_at": "2026-12-30T14:54:46.546550+00:00",
   "status": "incomplete",
   "report": "/home/runner/work/Agent_Internships/Agent_Internships/internship.md",
-  "collected": 636,
-  "excluded": 633,
+  "collected": 634,
+  "excluded": 631,
   "matches": 3,
   "open": 3,
   "unverified": 0,
@@ -12,8 +12,8 @@
     {
       "name": "Murex employer Workday",
       "complete": false,
-      "pages": 1,
-      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/job/Santiago/Staff-Accountant_JR102652"
+      "pages": 0,
+      "error": "SourceError: HTTP 429: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs"
     },
     {
       "name": "Qube employer Greenhouse",
